@@ -15,7 +15,7 @@
 †Corresponding author
 
 [![Project Page](https://img.shields.io/badge/Project-Page-1E90FF)](https://cmlab-korea.github.io/PerturbGS/)
-![arXiv](https://img.shields.io/badge/arXiv-TBD-b31b1b.svg)
+[![arXiv](https://img.shields.io/badge/arXiv-2611.39362-b31b1b.svg)](https://arxiv.org/abs/2611.39362)
 ![Stars](https://img.shields.io/github/stars/CMLab-Korea/PerturbGS?style=social)
 
 This repository is the official PyTorch implementation of
@@ -27,6 +27,7 @@ This repository is the official PyTorch implementation of
 
 ## News
 
+- **2026.12.02**: PerturbGS [paper](https://arxiv.org/abs/2611.39362) is released on arXiv.
 - **2026.11.27**: PerturbGS [Project page](https://cmlab-korea.github.io/PerturbGS/) is initially released.
 
 ---
@@ -101,7 +102,19 @@ for their public implementations.
 
 ## Citation
 
-The BibTeX entry will be added with the arXiv release.
+If you find PerturbGS useful in your research, please consider citing:
+
+```bibtex
+@misc{youn2026perturbgsfastscalablegaussian,
+      title={PerturbGS: Fast and Scalable Gaussian Splatting via Camera Perturbations},
+      author={Seokhyun Youn and Weeyoung Kwon and Junho Kim and Jihyong Oh},
+      year={2026},
+      eprint={2611.39362},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2611.39362},
+}
+```
 
 ---
 
