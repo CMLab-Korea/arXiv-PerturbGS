@@ -16,7 +16,7 @@
 
 [![Project Page](https://img.shields.io/badge/Project-Page-1E90FF)](https://cmlab-korea.github.io/PerturbGS/)
 [![arXiv](https://img.shields.io/badge/arXiv-2611.39362-b31b1b.svg)](https://arxiv.org/abs/2611.39362)
-![Stars](https://img.shields.io/github/stars/CMLab-Korea/PerturbGS?style=social)
+![Stars](https://img.shields.io/github/stars/CMLab-Korea/arXiv-PerturbGS?style=social)
 
 This repository is the official PyTorch implementation of
 **"PerturbGS: Fast and Scalable Gaussian Splatting via Camera Perturbations."**
@@ -120,6 +120,6 @@ If you find PerturbGS useful in your research, please consider citing:
 
 ## Star History
 
-<a href="https://www.star-history.com/#CMLab-Korea/PerturbGS&Date">
-  <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=CMLab-Korea/PerturbGS&type=Date">
+<a href="https://www.star-history.com/#CMLab-Korea/arXiv-PerturbGS&Date">
+  <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=CMLab-Korea/arXiv-PerturbGS&type=Date">
 </a>
